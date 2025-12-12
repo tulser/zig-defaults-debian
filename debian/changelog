@@ -1,34 +1,5 @@
-zig-defaults (0.15.0~exp1) experimental; urgency=medium
+zig-defaults (0.15.2) experimental; urgency=medium
 
-  * Use zig-0.15 (nightly) as default zig
-  * Use semantic versioning of tracked default zig version to keep in line
-    with other <compiler>-default packages
+  * Change to upstream version 0.15.2
 
- -- W. Connor Yates <self@wcyates.xyz>  Fri, 02 May 2025 23:31:52 -0400
-
-zig-defaults (4) experimental; urgency=medium
-
-  * Transfer to Debian Zig Team.
-  * Keep this in experimental until we have a Zig implementation
-    available for unstable.
-
- -- nick black <dank@debian.org>  Sun, 16 Mar 2025 10:19:01 -0400
-
-zig-defaults (3) unstable; urgency=medium
-
-  * Use zig0.14 now that it's available.
-
- -- nick black <dank@debian.org>  Thu, 06 Mar 2025 10:39:39 -0500
-
-zig-defaults (2) unstable; urgency=medium
-
-  * Fix VCS links
-  * Install link to compressed zig0.13 man page
-
- -- nick black <dank@debian.org>  Sun, 02 Mar 2025 07:30:44 -0500
-
-zig-defaults (1) unstable; urgency=medium
-
-  * Initial release, use zig0.13 as default
-
- -- nick black <dank@debian.org>  Sun, 05 Jan 2025 05:16:54 -0500
+ -- W. Connor Yates <self@wcyates.xyz>  Fri, 12 Dec 2025 01:42:35 -0500
