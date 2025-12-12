@@ -1,0 +1,21 @@
+Source: zig-defaults
+Priority: optional
+Maintainer: W. Connor Yates <self@wcyates.xyz>
+Standards-Version: 4.7.0
+Build-Depends: debhelper-compat (= 13)
+Section: devel
+Rules-Requires-Root: no
+Homepage: https://salsa.debian.org/zig-team/zig-defaults
+Vcs-Browser: https://salsa.debian.org/zig-team/zig-defaults
+Vcs-Git: https://salsa.debian.org/zig-team/zig-defaults.git
+
+Package: zig
+Architecture: any
+Multi-Arch: foreign
+Depends: ${misc:Depends},
+         zig-0.15
+Description: Default Zig toolchain
+ A general-purpose programming language and toolchain
+ for maintaining robust, optimal and reusable software.
+ .
+ This is a dependency package providing the default Zig compiler.

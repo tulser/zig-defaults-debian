@@ -1,0 +1,2 @@
+/usr/lib/zig-0.15/bin/zig usr/bin/zig
+/usr/share/man/man1/zig-0.15.1.gz usr/share/man/man1/zig.1.gz
