@@ -3,8 +3,7 @@ Upstream-Name: zig-defaults
 Source: https://salsa.debian.org/zig-team/zig-defaults
 
 Files: *
-Copyright: 2025 nick black <dank@debian.org>
-           2025 W. Connor Yates <self@wcyates.xyz>
+Copyright: 2026 W. Connor Yates <self@wcyates.xyz>
 License: Expat
 
 License: Expat

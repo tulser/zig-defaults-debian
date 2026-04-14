@@ -1,3 +1,9 @@
+zig-defaults (0.16.0) experimental; urgency=medium
+
+  * Change to 0.16.0 release
+
+ -- W. Connor Yates <self@wcyates.xyz>  Mon, 13 Apr 2026 22:15:10 -0400
+
 zig-defaults (0.15.2) experimental; urgency=medium
 
   * Change to upstream version 0.15.2
